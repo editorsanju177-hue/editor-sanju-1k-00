@@ -895,7 +895,6 @@
           <div class="relative aspect-[4/3] overflow-hidden bg-slate-900 cursor-pointer" onclick="openLightbox('${photo.id}')">
             <img src="${photo.url}" alt="${photo.title}" loading="lazy"
                  class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent opacity-80 group-hover:opacity-95 transition-opacity"></div>
 
             <!-- Category Badge -->
             <span class="absolute top-3 left-3 px-3 py-1 rounded-full text-[11px] font-bold bg-black/60 backdrop-blur-md text-amber-300 border border-white/15">
@@ -907,13 +906,6 @@
                 NEW UPLOAD
               </span>
             ` : ''}
-
-            <!-- Hover Zoom Icon -->
-            <div class="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
-              <span class="w-11 h-11 rounded-full bg-white/20 backdrop-blur-md border border-white/30 flex items-center justify-center text-white">
-                <i class="fa-solid fa-expand"></i>
-              </span>
-            </div>
           </div>
 
           <div class="p-4 flex items-center justify-between gap-3 bg-[#0c0e17]">
